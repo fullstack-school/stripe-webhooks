@@ -1,0 +1,58 @@
+{
+  "on": {
+    "date": "2026-12-06T23:50:53.507Z",
+    "machine": "AMD EPYC 7B13, 8 cores",
+    "os": "linux 6.12.68+ x64",
+    "node": "v24.23.0",
+    "postgres": "18.7"
+  },
+  "pairs": 500,
+  "matrix": {
+    "retry": {
+      "none": 2,
+      "check-then-insert": 1,
+      "claim-first": 1,
+      "effect-key": 1
+    },
+    "concurrent": {
+      "none": 2,
+      "check-then-insert": 2,
+      "claim-first": 1,
+      "effect-key": 1
+    },
+    "success-page": {
+      "none": 2,
+      "check-then-insert": 2,
+      "claim-first": 2,
+      "effect-key": 1
+    },
+    "two-events": {
+      "none": 2,
+      "check-then-insert": 2,
+      "claim-first": 2,
+      "effect-key": 1
+    },
+    "crash": {
+      "none": 1,
+      "check-then-insert": 1,
+      "claim-first": 0,
+      "effect-key": 1
+    },
+    "out-of-order": {
+      "none": "active",
+      "check-then-insert": "active",
+      "claim-first": "active",
+      "effect-key": "canceled"
+    }
+  },
+  "doubled": {
+    "none": 500,
+    "check-then-insert": 251,
+    "claim-first": 0,
+    "effect-key": 0
+  },
+  "burst": {
+    "events": 20,
+    "reads": 2
+  }
+}
